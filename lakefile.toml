@@ -1,0 +1,6 @@
+name = "fomega-typability"
+version = "0.1.0"
+defaultTargets = ["FomegaCollapse"]
+
+[[lean_lib]]
+name = "FomegaCollapse"

@@ -1,0 +1,24 @@
+{
+  "use_stdin": true,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "pp_to_stdout": true,
+  "print_success_message": true,
+  "pp_declars": [
+    "FomegaCollapse.binary_collapse",
+    "FomegaCollapse.collapse_at_order",
+    "FomegaCollapse.witness_exact_order",
+    "FomegaCollapse.endomorphism_separation",
+    "FomegaCollapse.Ranked.active_prefix",
+    "FomegaCollapse.exact_height_bounds",
+    "FomegaCollapse.height_separation",
+    "FomegaCollapse.Matrix.threshold",
+    "FomegaCollapse.first_jump"
+  ]
+}
